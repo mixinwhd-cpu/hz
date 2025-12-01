@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of Copy of AI 换装大师",
+  "description": "一个虚拟试衣间应用，允许用户上传全身照片和衣物，使用 Gemini AI 生成逼真的虚拟试穿效果。",
+  "requestFramePermissions": []
+}
